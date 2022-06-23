@@ -35,7 +35,7 @@ For brevity, var, semicolons and toString calls have been omitted in the example
     * [ToPrecision](#toprecision)
     * [ToString](#tostring)
     * [ValueOf](#valueof)
-  * [Properties](#properties-1)
+  * [Instance Properties](#instance-properties)
 * [Errors](#errors)
 
 
@@ -684,7 +684,7 @@ x.ToString()                // "0"
 To prevent accidental usage of Big numbers with arithmetic operators, if `Big.STRICT` is `true` any explicit or implicit calls to `ValueOf` will result in an error.
 
 
-## Properties
+## Instance Properties
 
 A Big number is an object with three properties:
 
