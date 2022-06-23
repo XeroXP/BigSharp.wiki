@@ -755,119 +755,119 @@ The message of the errors always begins with [BigSharp], for example:
     </thead>
     <tbody>
         <tr>
-            <td rowspan=2>`Big`<br/>
-`Cmp`<br/>
-`Div`<br/>
-`Eq` `Gt` `Gte` `Lt` `Lte`<br/>
-`Minus`<br/>
-`Mod`<br/>
-`Plus`<br/>
-`Times`</td>
+            <td rowspan=2><code>Big</code><br/>
+<code>Cmp</code><br/>
+<code>Div</code><br/>
+<code>Eq</code> <code>Gt</code> <code>Gte</code> <code>Lt</code> <code>Lte</code><br/>
+<code>Minus</code><br/>
+<code>Mod</code><br/>
+<code>Plus</code><br/>
+<code>Times</code></td>
             <td>Invalid value</td>
             <td>Invalid value</td>
         </tr>
         <tr>
             <td>String expected</td>
-            <td>`Big.STRICT` is `true`</td>
+            <td><code>Big.STRICT</code> is <code>true</code></td>
         </tr>
         <tr>
-            <td rowspan=3>`Div`</td>
+            <td rowspan=3><code>Div</code></td>
             <td>Division by zero</td>
             <td>Division by zero</td>
         </tr>
         <tr>
             <td>Invalid decimal places</td>
-            <td>Invalid `Big.DP`</td>
+            <td>Invalid <code>Big.DP</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `Big.RM`</td>
+            <td>Invalid <code>Big.RM</code></td>
         </tr>
         <tr>
-            <td>`Mod`</td>
+            <td><code>Mod</code></td>
             <td>Division by zero</td>
             <td>Modulo zero</td>
         </tr>
         <tr>
-            <td rowspan=3>`Pow`</td>
+            <td rowspan=3><code>Pow</code></td>
             <td>Invalid exponent</td>
             <td>Invalid exponent</td>
         </tr>
         <tr>
             <td>Invalid decimal places</td>
-            <td>Invalid `Big.DP`</td>
+            <td>Invalid <code>Big.DP</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `Big.RM`</td>
+            <td>Invalid <code>Big.RM</code></td>
         </tr>
         <tr>
-            <td rowspan=2>`Prec`</td>
+            <td rowspan=2><code>Prec</code></td>
             <td>Invalid precision</td>
-            <td>Invalid `sd`</td>
+            <td>Invalid <code>sd</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `rm`/`Big.RM`</td>
+            <td>Invalid <code>rm</code>/<code>Big.RM</code></td>
         </tr>
         <tr>
-            <td rowspan=2>`Round`</td>
+            <td rowspan=2><code>Round</code></td>
             <td>Invalid decimal places</td>
-            <td>Invalid `dp`</td>
+            <td>Invalid <code>dp</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `rm`/`Big.RM`</td>
+            <td>Invalid <code>rm</code>/<code>Big.RM</code></td>
         </tr>
         <tr>
-            <td rowspan=3>`Sqrt`</td>
+            <td rowspan=3><code>Sqrt</code></td>
             <td>No square root</td>
             <td>Negative number</td>
         </tr>
         <tr>
             <td>Invalid decimal places</td>
-            <td>Invalid `Big.DP`</td>
+            <td>Invalid <code>Big.DP</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `Big.RM`</td>
+            <td>Invalid <code>Big.RM</code></td>
         </tr>
         <tr>
-            <td rowspan=2>`ToExponential`</td>
+            <td rowspan=2><code>ToExponential</code></td>
             <td>Invalid decimal places</td>
-            <td>Invalid `dp`</td>
+            <td>Invalid <code>dp</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `rm`/`Big.RM`</td>
+            <td>Invalid <code>rm</code>/<code>Big.RM</code></td>
         </tr>
         <tr>
-            <td rowspan=2>`ToFixed`</td>
+            <td rowspan=2><code>ToFixed</code></td>
             <td>Invalid decimal places</td>
-            <td>Invalid `dp`</td>
+            <td>Invalid <code>dp</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `rm`/`Big.RM`</td>
+            <td>Invalid <code>rm</code>/<code>Big.RM</code></td>
         </tr>
         <tr>
-            <td>`ToNumber`</td>
+            <td><code>ToNumber</code></td>
             <td>Imprecise conversion</td>
-            <td>`Big.STRICT` is `true`</td>
+            <td><code>Big.STRICT</code> is <code>true</code></td>
         </tr>
         <tr>
-            <td rowspan=2>`ToPrecision`</td>
+            <td rowspan=2><code>ToPrecision</code></td>
             <td>Invalid precision</td>
-            <td>Invalid `sd`</td>
+            <td>Invalid <code>sd</code></td>
         </tr>
         <tr>
             <td>Invalid rounding mode</td>
-            <td>Invalid `rm`/`Big.RM`</td>
+            <td>Invalid <code>rm</code>/<code>Big.RM</code></td>
         </tr>
         <tr>
-            <td>`ValueOf`</td>
+            <td><code>ValueOf</code></td>
             <td>ValueOf disallowed</td>
-            <td>`Big.STRICT` is `true`</td>
+            <td><code>Big.STRICT</code> is <code>true</code></td>
         </tr>
     </tbody>
 </table>
