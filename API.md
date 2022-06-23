@@ -63,12 +63,12 @@ Returns a new Big number with value `n`.
 Throws if `n` is invalid.
 
 ```csharp
-x = new Big(9)                       // '9'
-y = new Big(x)                       // '9'
-new Big('5032485723458348569331745.33434346346912144534543')
-new Big('4.321e+4')                  // '43210'
-new Big('-735.0918e-430')            // '-7.350918e-428'
-new Big(435.345)                         // '435.345'
+x = new Big(9)                       // "9"
+y = new Big(x)                       // "9"
+new Big("5032485723458348569331745.33434346346912144534543")
+new Big("4.321e+4")                  // "43210"
+new Big("-735.0918e-430")            // "-7.350918e-428'
+new Big(435.345)                     // "435.345"
 ```
 
 # Properties
@@ -102,17 +102,17 @@ The rounding mode used in operations involving division and by `Round`, `ToExpon
 
 | Property | Value | Description | BigDecimal equivalent |
 | --- | --- | --- | --- |
-| Big.ROUND_DOWN | 0 | Rounds towards zero. I.e. truncate, no rounding. | ROUND_DOWN |
-| Big.roundHalfUp | 1 | Rounds towards nearest neighbour. If equidistant, rounds away from zero. | ROUND_HALF_UP |
-| Big.ROUND_HALF_EVEN | 2 | Rounds towards nearest neighbour. If equidistant, rounds towards even neighbour. | ROUND_HALF_EVEN |
-| Big.ROUND_UP | 3 | Rounds away from zero. | ROUND_UP |
+| RoundingMode.ROUND_DOWN | 0 | Rounds towards zero. I.e. truncate, no rounding. | ROUND_DOWN |
+| RoundingMode.roundHalfUp | 1 | Rounds towards nearest neighbour. If equidistant, rounds away from zero. | ROUND_HALF_UP |
+| RoundingMode.ROUND_HALF_EVEN | 2 | Rounds towards nearest neighbour. If equidistant, rounds towards even neighbour. | ROUND_HALF_EVEN |
+| RoundingMode.ROUND_UP | 3 | Rounds away from zero. | ROUND_UP |
 
 The value will be checked for validity when one of the above methods is called.
 An error will be thrown if the value is found to be invalid.
 
 ```csharp
-Big.RM = Big.ROUND_DOWN
-Big.RM = Big.ROUND_UP
+Big.RM = RoundingMode.ROUND_DOWN
+Big.RM = RoundingMode.ROUND_UP
 ```
 
 
@@ -167,14 +167,14 @@ When set to `true`, an error will be thrown if a primitive number is passed to t
 
 ```csharp
 Big.STRICT = true
-x = new Big(1)                    // 'TypeError: [BigSharp] String expected'
+x = new Big(1)                    // "TypeError: [BigSharp] String expected"
 y = new Big("1.000000000000000000001")
-y.ToNumber()                      // 'Error: [BigSharp] Imprecise conversion'
+y.ToNumber()                      // "Error: [BigSharp] Imprecise conversion"
 
 Big.STRICT = false
 x = new Big(0.1)
 y = new Big("1.000000000000000000001")
-2 + y                             // '21.000000000000000000001'
+2 + y                             // "21.000000000000000000001'
 y.ToNumber()                      // 1
 ```
 
