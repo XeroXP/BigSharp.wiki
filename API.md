@@ -35,7 +35,7 @@ For brevity, var, semicolons and toString calls have been omitted in the example
     * [ToPrecision](#toprecision)
     * [ToString](#tostring)
     * [ValueOf](#valueof)
-  * [Properties](#properties)
+  * [Properties](#properties-1)
 * [Errors](#errors)
 
 
@@ -743,7 +743,7 @@ y.s                        // -1
 The errors that are thrown are instances of BigException.
 The message of the errors always begins with [BigSharp], for example:
 
-> Error: [big.js] Invalid value
+> Error: [BigSharp] Invalid value
 
 <table>
     <thead>
