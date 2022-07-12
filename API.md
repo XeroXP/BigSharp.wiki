@@ -1,6 +1,6 @@
 # API
 
-For brevity, var, semicolons and toString calls have been omitted in the examples below.
+For brevity, var, semicolons and ToString calls have been omitted in the examples below.
 
 * [CONSTRUCTOR](#constructor)
 * [Properties](#properties)
